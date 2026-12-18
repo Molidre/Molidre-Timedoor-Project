@@ -14,3 +14,12 @@ C2T2 - Menampilkan Konten Lain :
 2. Anchor Link
 3. Style text-transform
 4. Style text-decoration
+
+C2T3 - Partisi :
+1. Style font-size
+2. Tag Span (span)
+3. Tag Div
+4. Image; Style float
+5. Style background-color 
+6. Style text-align
+7. Nested Div
