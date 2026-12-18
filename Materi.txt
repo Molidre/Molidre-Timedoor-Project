@@ -1,0 +1,16 @@
+C2T1 - Menampilkan Konten Teks :
+1. Tag Heading (h1 - h6)
+2. Tag Paragraf (p)
+3. Tag Italic (i)
+4. Tag Bold <b>
+5. Tag Underline <u>
+6. Style color
+7. Style font-family
+8. Ordered List (ol); type
+9. Unordered List (ul); style="list-style: disc"
+
+C2T2 - Menampilkan Konten Lain :
+1. Image; src dan alt; style width dan height
+2. Anchor Link
+3. Style text-transform
+4. Style text-decoration
