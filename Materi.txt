@@ -6,20 +6,31 @@ C2T1 - Menampilkan Konten Teks :
 5. Tag Underline <u>
 6. Style color
 7. Style font-family
-8. Ordered List (ol); type
-9. Unordered List (ul); style="list-style: disc"
+8. Tag Ordered List (ol); type
+9. Tag Unordered List (ul); style="list-style: disc"
 
 C2T2 - Menampilkan Konten Lain :
-1. Image; src dan alt; style width dan height
-2. Anchor Link
+1. Tag Image (img); src dan alt; style width dan height
+2. Tag Anchor Link (a)
 3. Style text-transform
 4. Style text-decoration
 
 C2T3 - Partisi :
 1. Style font-size
 2. Tag Span (span)
-3. Tag Div
-4. Image; Style float
+3. Tag Div (div)
+4. Style Image float
 5. Style background-color 
 6. Style text-align
 7. Nested Div
+
+C2T4 - Tabel :
+1. Tag Table (table)
+2. Tag Tabel baris (tr)
+3. Tag Tabel judul kolom (th)
+4. Tag Tabel sel (td)
+5. Style Tabel border-collapse
+6. Style border
+7. Style Table colspan
+8. Style Tabel rowspan
+9. Style Tabel vertical-align

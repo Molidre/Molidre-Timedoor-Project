@@ -5,32 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Illustrator</title>
   </head>
+  <style>
+    th,
+    td {
+      border: 1px solid black;
+      text-align: center;
+      vertical-align: center;
+    }
+  </style>
   <body style="background-color: lemonchiffon">
-    <img
-      src="/assets/images/landing-image.webp"
-      alt=""
-      style="height: 150px; float: right"
-    />
-    <div style="text-align: center">
-      <h1
-        style="
-          font-family:
-            &quot;Trebuchet MS&quot;, &quot;Lucida Sans Unicode&quot;,
-            &quot;Lucida Grande&quot;, &quot;Lucida Sans&quot;, Arial,
-            sans-serif;
-          font-size: 50px;
-        "
-      >
-        Illustrator
-      </h1>
-      <p style="color: red">
-        The place you imagine becomes
-        <b style="text-transform: uppercase">real</b>
-      </p>
-      <p>
-        Rating : 4.9 of 5 <b>star</b>, from <i>100.000 <u>respondent</u></i>
-      </p>
+    <!-- Landing Page -->
+    <div>
+      <img
+        src="/assets/images/landing-image.webp"
+        alt=""
+        style="height: 150px; float: right"
+      />
+      <div style="text-align: center">
+        <h1
+          style="
+            font-family:
+              &quot;Trebuchet MS&quot;, &quot;Lucida Sans Unicode&quot;,
+              &quot;Lucida Grande&quot;, &quot;Lucida Sans&quot;, Arial,
+              sans-serif;
+            font-size: 50px;
+          "
+        >
+          Illustrator
+        </h1>
+        <p style="color: red">
+          The place you imagine becomes
+          <b style="text-transform: uppercase">real</b>
+        </p>
+        <p>
+          Rating : 4.9 of 5 <b>star</b>, from <i>100.000 <u>respondent</u></i>
+        </p>
+      </div>
     </div>
+
+    <!-- Review -->
     <div>
       <h2><u>Review :</u></h2>
       <ul style="list-style: square">
@@ -46,22 +59,66 @@
         <a href="index.html" style="background-color: black">Buy now</a>
       </div>
     </div>
-    <h2>Our Product :</h2>
-    <ol>
-      <li>3D Vtuber</li>
-      <li>2D Vtuber</li>
-      <li>PNG Vtuber</li>
-    </ol>
-    <h3>
-      Here’s an example of a vtuber, so you can imagine what a 2D/3D/PNG vtuber
-      is like
-    </h3>
-    <img src="/assets/images/3D 2D PNG Vtuber.jpg" alt="Vtuber Example" />
-    <p>
-      Interested in information about
-      <span style="text-decoration: underline wavy">Vtubers</span>?? Check out
-      more information here 👉
-      <a href="https://en.wikipedia.org/wiki/VTuber">click here</a>
-    </p>
+
+    <!-- Informatiion Product -->
+    <div>
+      <h2>Our Product :</h2>
+      <ol>
+        <li>3D Vtuber</li>
+        <li>2D Vtuber</li>
+        <li>PNG Vtuber</li>
+      </ol>
+      <h3>
+        Here’s an example of a vtuber, so you can imagine what a 2D/3D/PNG
+        vtuber is like
+      </h3>
+      <img src="/assets/images/3D 2D PNG Vtuber.jpg" alt="Vtuber Example" />
+      <p>
+        Interested in information about
+        <span style="text-decoration: underline wavy">Vtubers</span>?? Check out
+        more information here 👉
+        <a href="https://en.wikipedia.org/wiki/VTuber">click here</a>
+      </p>
+    </div>
+
+    <!-- Tabel Prize -->
+    <div style="background-color: white">
+      <h2>Product Prize :</h2>
+      <table
+        style="
+          border: 1px solid black;
+          border-collapse: collapse;
+          font-size: 20px;
+        "
+      >
+        <tr>
+          <th rowspan="2">No.</th>
+          <th rowspan="2">Product</th>
+          <th colspan="2">Time</th>
+        </tr>
+        <tr>
+          <td>Slow (2 Weeks)</td>
+          <td>Fast (5 days)</td>
+        </tr>
+        <tr>
+          <td>1.</td>
+          <td>PNG Vtuber</td>
+          <td>IDR 50.000</td>
+          <td>IDF 90.000</td>
+        </tr>
+        <tr>
+          <td>2.</td>
+          <td>2D Vtuber</td>
+          <td>IDR 100.000</td>
+          <td>IDF 170.000</td>
+        </tr>
+        <tr>
+          <td>3.</td>
+          <td>3D Vtuber</td>
+          <td>IDR 300.000</td>
+          <td>IDF 500.000</td>
+        </tr>
+      </table>
+    </div>
   </body>
 </html>
