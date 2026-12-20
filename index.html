@@ -14,12 +14,17 @@
     }
   </style>
   <body style="background-color: lemonchiffon">
-    <!-- Landing Page -->
-    <div>
+    <!-- Header -->
+    <header>
       <img
         src="/assets/images/landing-image.webp"
         alt=""
-        style="height: 150px; float: right"
+        style="
+          height: 150px;
+          float: right;
+          border: 1px dashed red;
+          border-radius: 5px;
+        "
       />
       <div style="text-align: center">
         <h1
@@ -41,84 +46,101 @@
           Rating : 4.9 of 5 <b>star</b>, from <i>100.000 <u>respondent</u></i>
         </p>
       </div>
-    </div>
+    </header>
 
     <!-- Review -->
-    <div>
-      <h2><u>Review :</u></h2>
-      <ul style="list-style: square">
-        <li>Whoaaa, website is so nice and clean - <i>Ananta</i></li>
-        <li>
-          There is no way, This website make my
-          <span style="text-decoration: line-through">Imposible</span> dream to
-          be real - <i>Lidre</i>
-        </li>
-        <li>Nicee, now I can be a vtuber - <i>Wira</i></li>
-      </ul>
+    <main>
       <div>
-        <a href="index.html" style="background-color: black">Buy now</a>
+        <h2><u>Review :</u></h2>
+        <ul style="list-style: square">
+          <li>Whoaaa, website is so nice and clean - <i>Ananta</i></li>
+          <li>
+            There is no way, This website make my
+            <span style="text-decoration: line-through">Imposible</span> dream
+            to be real - <i>Lidre</i>
+          </li>
+          <li>Nicee, now I can be a vtuber - <i>Wira</i></li>
+        </ul>
+        <div>
+          <a href="index.html" style="background-color: black">Buy now</a>
+        </div>
       </div>
-    </div>
 
-    <!-- Informatiion Product -->
-    <div>
-      <h2>Our Product :</h2>
-      <ol>
-        <li>3D Vtuber</li>
-        <li>2D Vtuber</li>
+      <!-- Informatiion Product -->
+      <div>
+        <h2>Our Product :</h2>
+        <ol>
+          <li>3D Vtuber</li>
+          <li>2D Vtuber</li>
+          <li>PNG Vtuber</li>
+        </ol>
+        <h3>
+          Here’s an example of a vtuber, so you can imagine what a 2D/3D/PNG
+          vtuber is like
+        </h3>
+        <img
+          src="/assets/images/3D 2D PNG Vtuber.jpg"
+          alt="Vtuber Example"
+          style="margin: 0px 200px"
+        />
+        <p style="text-align: center">
+          Interested in information about
+          <span style="text-decoration: underline wavy">Vtubers</span>?? Check
+          out more information here 👉
+          <a href="https://en.wikipedia.org/wiki/VTuber">click here</a>
+        </p>
+      </div>
+
+      <!-- Tabel Prize -->
+      <div style="background-color: white; padding: 20px">
+        <h2>Product Prize :</h2>
+        <table
+          style="
+            border: 1px solid black;
+            border-collapse: collapse;
+            font-size: 20px;
+            width: 750px;
+            margin: 0px auto;
+          "
+        >
+          <tr>
+            <th rowspan="2">No.</th>
+            <th rowspan="2">Product</th>
+            <th colspan="2">Time</th>
+          </tr>
+          <tr>
+            <td>Slow (2 Weeks)</td>
+            <td>Fast (5 days)</td>
+          </tr>
+          <tr>
+            <td>1.</td>
+            <td>PNG Vtuber</td>
+            <td>IDR 50.000</td>
+            <td>IDF 90.000</td>
+          </tr>
+          <tr>
+            <td>2.</td>
+            <td>2D Vtuber</td>
+            <td>IDR 100.000</td>
+            <td>IDF 170.000</td>
+          </tr>
+          <tr>
+            <td>3.</td>
+            <td>3D Vtuber</td>
+            <td>IDR 300.000</td>
+            <td>IDF 500.000</td>
+          </tr>
+        </table>
+      </div>
+    </main>
+    <footer style="background-color: aqua; padding: 5px 30px">
+      <h2 style="font-size: 20px">Product</h2>
+      <ul style="list-style: none">
         <li>PNG Vtuber</li>
-      </ol>
-      <h3>
-        Here’s an example of a vtuber, so you can imagine what a 2D/3D/PNG
-        vtuber is like
-      </h3>
-      <img src="/assets/images/3D 2D PNG Vtuber.jpg" alt="Vtuber Example" />
-      <p>
-        Interested in information about
-        <span style="text-decoration: underline wavy">Vtubers</span>?? Check out
-        more information here 👉
-        <a href="https://en.wikipedia.org/wiki/VTuber">click here</a>
-      </p>
-    </div>
-
-    <!-- Tabel Prize -->
-    <div style="background-color: white">
-      <h2>Product Prize :</h2>
-      <table
-        style="
-          border: 1px solid black;
-          border-collapse: collapse;
-          font-size: 20px;
-        "
-      >
-        <tr>
-          <th rowspan="2">No.</th>
-          <th rowspan="2">Product</th>
-          <th colspan="2">Time</th>
-        </tr>
-        <tr>
-          <td>Slow (2 Weeks)</td>
-          <td>Fast (5 days)</td>
-        </tr>
-        <tr>
-          <td>1.</td>
-          <td>PNG Vtuber</td>
-          <td>IDR 50.000</td>
-          <td>IDF 90.000</td>
-        </tr>
-        <tr>
-          <td>2.</td>
-          <td>2D Vtuber</td>
-          <td>IDR 100.000</td>
-          <td>IDF 170.000</td>
-        </tr>
-        <tr>
-          <td>3.</td>
-          <td>3D Vtuber</td>
-          <td>IDR 300.000</td>
-          <td>IDF 500.000</td>
-        </tr>
-      </table>
-    </div>
+        <li>2D Vtuber</li>
+        <li>3D Vtuber</li>
+      </ul>
+      <p style="text-align: center">&copy; Molidre. All rights reserved.</p>
+    </footer>
   </body>
 </html>

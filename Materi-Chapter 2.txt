@@ -31,6 +31,17 @@ C2T4 - Tabel :
 4. Tag Tabel sel (td)
 5. Style Tabel border-collapse
 6. Style border
+    border shorthand : border-width border-style border-color
 7. Style Table colspan
 8. Style Tabel rowspan
 9. Style Tabel vertical-align
+
+C2T5 - Struktur Website :
+1. Tag Header (header)
+2. Tag Main (main)
+3. Tag Footer (footer)
+4. Id dan Class // Masih belum dipakai, aku pakai saat div flex dan external css di pelajari
+5. Style margin; propery to center element : auto
+6. Style padding
+    margin and padding shorthand : top right bottom left; top&bottom left&right
+7. Style border-radius
